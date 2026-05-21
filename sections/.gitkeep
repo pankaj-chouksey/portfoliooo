@@ -1,0 +1,12 @@
+# Sections Directory
+
+This directory will contain your portfolio sections:
+- Hero section
+- About section
+- Projects section
+- Experience section
+- Skills section
+- Contact section
+- etc.
+
+Each section should be a separate component for better organization.

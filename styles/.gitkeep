@@ -1,0 +1,4 @@
+# Styles Directory
+
+This directory can contain additional CSS modules or style utilities if needed.
+Most styling should be done with Tailwind CSS classes.
