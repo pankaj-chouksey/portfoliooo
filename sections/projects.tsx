@@ -50,6 +50,24 @@ const projects = [
     link: "https://www.boyshostelbhopal.com/",
     tags: ["React", "MongoDB", "Tailwind"],
   },
+   {
+    id: 6,
+    title: "Royal establishment",
+    description:
+      "Built a responsive B2B website for a hospital furniture and medical equipment manufacturer, featuring product catalogs, inquiry forms, and a professional user experience.",
+    image: "/royal.png",
+    link: "https://royalestablishment.com/",
+    tags: ["PHP", "SQL"],
+  },
+  {
+    id: 7,
+    title: "Aamir Enterprises",
+    description:
+      "Designed and developed a responsive website for a POP and false ceiling contractor, featuring modern UI/UX, service showcases, project galleries, and optimized lead generation.",
+    image: "/aamir.png",
+    link: "https://www.aamirenterprises.site/",
+    tags: ["React", "MongoDB", "Tailwind"],
+  },
 ];
 
 export function Projects() {
