@@ -119,9 +119,9 @@ export function Hero() {
                 <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/10 via-transparent to-transparent opacity-50" />
                 <div className="relative space-y-4">
                   <div className="space-y-2">
-                    <h3 className="text-white font-semibold text-lg tracking-tight">Product-Focused Creator</h3>
+                    <h3 className="text-white font-semibold text-lg tracking-tight">15 + Projects Delivered</h3>
                     <p className="text-white/70 text-sm leading-relaxed font-light">
-                      Full Stack Developer & UI/UX Designer focused on crafting modern digital products from idea to deployment.
+                      Delivered more than 15 projects for businesses and clients worldwide.
                     </p>
                   </div>
                   <div className="flex items-center gap-2 pt-2">

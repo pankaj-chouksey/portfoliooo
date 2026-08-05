@@ -68,6 +68,15 @@ const projects = [
     link: "https://www.aamirenterprises.site/",
     tags: ["React", "MongoDB", "Tailwind"],
   },
+   {
+    id: 8,
+    title: "AANOUKYA AVENUES",
+    description:
+      "Built a fully animated website for construction and interior company situated in Banglore",
+    image: "/aanoukya.png",
+    link: "https://minimal-products-945796.framer.app/",
+    tags: ["Framer motion"],
+  },
 ];
 
 export function Projects() {
@@ -136,7 +145,7 @@ export function Projects() {
                 <img
                   src={project.image ?? ""}
                   alt={project.title}
-                  className="w-full h-full object-cover object-left-top"
+                  className="w-full h-full object-cover object-left    -top"
                 />
               </motion.div>
             </AnimatePresence>
